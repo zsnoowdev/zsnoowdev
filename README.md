@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/avatar.png" width="180" alt="zsnoowdev — fictional developer avatar" />
+
   <h1>zsnoowdev</h1>
   <p><strong>Software Developer · Backend & Full Stack</strong></p>
   <p>Building reliable software, thoughtful architectures and digital products.</p>
